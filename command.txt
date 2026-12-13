@@ -1,0 +1,15 @@
+✅ الحل السريع
+أعد إنشاء الـ virtual environment:
+
+احذف القديم:
+rm -rf .venv
+أنشئ واحد جديد:
+python3 -m venv .venv
+فعّله:
+source .venv/bin/activate
+ثم ثبت المتطلبات:
+pip install -r requirements.txt
+
+
+run 
+python -m "balla erp system.main"
